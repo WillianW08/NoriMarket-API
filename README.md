@@ -102,11 +102,12 @@ Content-Type: application/json
 POST http://localhost:8080/api/produtos
 Content-Type: application/json
 
-{
-  "nome": "Baozi de Carne",
-  "preco": 5.50,
-  "estoque": true
-}
+    {
+        "id": 2,
+        "nome": "Lamen Tradicional",
+        "preco": 18.90,
+        "estoque": true
+    }
 ```
 
 ### 3. Criar Pedido
