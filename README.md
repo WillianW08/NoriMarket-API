@@ -1,6 +1,6 @@
 # NoriMarket API REST
 
-API REST simples para controle de clientes, produtos e pedidos da Baozi Store.
+API REST simples para controle de clientes, produtos e pedidos da NoriMarket.
 
 ## Informações do Projeto
 
