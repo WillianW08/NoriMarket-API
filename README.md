@@ -37,26 +37,27 @@ API REST simples para controle de clientes, produtos e pedidos da Baozi Store.
 
 ## Estrutura do Projeto
 
+```text
 src/
 ├── main/
-│ ├── java/
-│ │ └── com/baozi/
-│ │ ├── NoriMarketApplication.java (Classe Principal)
-│ │ ├── controller/
-│ │ │ ├── ClienteController.java
-│ │ │ ├── ProdutoController.java
-│ │ │ └── PedidoController.java
-│ │ ├── model/
-│ │ │ ├── Cliente.java
-│ │ │ ├── Produto.java
-│ │ │ └── Pedido.java
-│ │ └── repository/
-│ │ ├── ClienteRepository.java
-│ │ ├── ProdutoRepository.java
-│ │ └── PedidoRepository.java
-│ └── resources/
-│ ├── application.properties
-│ └── data.sql
+│   ├── java/
+│   │   └── com/baozi/
+│   │       ├── NoriMarketApplication.java  (Classe Principal)
+│   │       ├── controller/
+│   │       │   ├── ClienteController.java
+│   │       │   ├── ProdutoController.java
+│   │       │   └── PedidoController.java
+│   │       ├── model/
+│   │       │   ├── Cliente.java
+│   │       │   ├── Produto.java
+│   │       │   └── Pedido.java
+│   │       └── repository/
+│   │           ├── ClienteRepository.java
+│   │           ├── ProdutoRepository.java
+│   │           └── PedidoRepository.java
+│   └── resources/
+│       ├── application.properties
+│       └── data.sql
 └── pom.xml
 ```
 
